@@ -1,0 +1,2 @@
+           Time (ns)	    Energy
+                  85	   0.00000
